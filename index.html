@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Professors International Science School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="loginView" class="login-shell">
+  <div class="login-art">
+    <div class="brand-mark">P<span>✦</span></div>
+    <p class="eyebrow">LEARN • DISCOVER • INNOVATE</p>
+    <h1>Building minds.<br><em>Shaping the future.</em></h1>
+    <p class="art-copy">A smarter school experience for students, teachers, parents and administrators.</p>
+    <div class="science-orbit"><span>✳</span><b>π</b><i>⚛</i><small>∑</small></div>
+    <div class="art-footer">PROFESSORS INTERNATIONAL SCIENCE SCHOOL</div>
+  </div>
+  <div class="login-panel">
+    <div class="mobile-brand"><div class="brand-mark">P<span>✦</span></div><b>PISS</b></div>
+    <div class="login-content">
+      <div class="eyebrow blue">WELCOME BACK</div><h2>Sign in to your<br>school portal</h2>
+      <p class="muted">Enter your account details to continue.</p>
+      <form id="loginForm">
+        <label>Email address</label><input id="email" type="email" placeholder="name@school.com" required>
+        <label>Password</label><input id="password" type="password" placeholder="Enter your password" required>
+        <div class="form-row"><label class="remember"><input type="checkbox"> Remember me</label><span class="muted tiny">Contact school admin for help</span></div>
+        <button class="primary full">Sign in <span>→</span></button>
+        <p id="loginError" class="error"></p>
+      </form>
+      <div class="demo-note"><b>Demo administrator account</b><br>admin@piss.edu.ng<br>Password: ChangeMe123!<br><span>Change this password before using the system.</span></div>
+    </div>
+    <div class="copyright">© 2026 Professors International Science School</div>
+  </div>
+</div>
+<div id="appView" class="app-shell hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><div class="brand-mark small">P<span>✦</span></div><div><b>PROFESSORS</b><small>INTERNATIONAL SCIENCE SCHOOL</small></div></div>
+    <div class="side-label">MAIN MENU</div>
+    <button class="nav active" data-page="dashboard"><span>▦</span> Dashboard</button>
+    <button class="nav" data-page="students"><span>♙</span> Students</button>
+    <button class="nav" data-page="attendance"><span>◷</span> Attendance</button>
+    <button class="nav" data-page="exams"><span>▤</span> Exams & Results</button>
+    <button class="nav" data-page="fees"><span>₦</span> Fees & Payments</button>
+    <button class="nav" data-page="timetable"><span>▦</span> Timetable</button>
+    <button class="nav" data-page="announcements"><span>◉</span> Announcements</button>
+    <div class="side-bottom"><div class="help-card"><div class="help-icon">✦</div><b>Need assistance?</b><p>Contact the school administrator for support.</p></div><button id="logout" class="logout">↪ &nbsp; Sign out</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button id="menuToggle" class="menu-toggle">☰</button><div><div class="crumb">School portal <span>/</span> <b id="crumb">Dashboard</b></div><div class="date" id="today"></div></div><div class="top-actions"><button class="icon-btn">♧</button><div class="avatar" id="avatar">A</div><div><b id="userName">Administrator</b><small id="userRole">Admin</small></div></div></header>
+    <section id="pageContent" class="content"></section>
+    <footer>© 2026 Professors International Science School <span>Education • Excellence • Innovation</span></footer>
+  </main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+<script src="/app.js"></script>
+</body></html>
