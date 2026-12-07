@@ -1,0 +1,32 @@
+{
+  "school": {
+    "name": "Professors International Science School",
+    "location": "Zaria, Kaduna State, Nigeria",
+    "sections": {
+      "Nursery": [
+        "Nursery 1",
+        "Nursery 2",
+        "Nursery 3"
+      ],
+      "Junior Secondary": [
+        "JSS 1",
+        "JSS 2",
+        "JSS 3"
+      ],
+      "Senior Secondary": [
+        "SS 1",
+        "SS 2",
+        "SS 3"
+      ]
+    },
+    "academic_calendar": {
+      "terms": [
+        "First Term",
+        "Second Term",
+        "Third Term"
+      ],
+      "session_example": "2026/2027"
+    },
+    "currency": "NGN"
+  }
+}
